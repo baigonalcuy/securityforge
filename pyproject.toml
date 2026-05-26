@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "securityforge"
+version = "0.1.0"
+description = "Multi-agent AI vulnerability scanner powered by MiMo v2.5 Pro"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+readme = "README.md"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"

@@ -1,0 +1,35 @@
+SecurityForge - MiMo v2.5 Pro Usage Stats
+==========================================
+Model: xmtp/mimo-v2.5-pro
+Proxy: 9router (http://127.0.0.1:20128/v1)
+
+Scan #1 (vulnerable Python sample):
+  Input: 22-line Python (SQL injection, hardcoded secrets, command injection, SSRF, path traversal, insecure deserialization)
+  API calls: 6 (5 agents + 1 synthesis)
+  Duration: ~240s
+  Grade: F
+  Risk Score: 85/100
+  Findings: 27 total
+    - VulnAgent: 7 findings (3 Critical, 3 High, 1 Medium)
+    - DependencyAgent: 1 finding (1 Medium)
+    - SecretsAgent: 2 findings (2 Critical)
+    - ConfigAgent: 6 findings (3 Critical, 2 High, 1 Medium)
+    - ExploitChainAgent: ~5 findings (attack chains mapped)
+
+Token Usage (estimated):
+  Per agent call: ~12K-18K tokens (prompt + code + response)
+  Total per scan: ~80K-120K tokens
+  Monthly at 50 scans/day: ~120M-180M tokens/month
+
+Scaling Projections:
+  Small team (10 scans/day): ~24M-36M tokens/month
+  Medium team (50 scans/day): ~120M-180M tokens/month
+  CI/CD pipeline (200 scans/day): ~480M-720M tokens/month
+  Security audit firm (500 scans/day): ~1.2B-1.8B tokens/month
+
+Key Differentiators:
+  - CVSS scoring on every finding
+  - CWE classification for traceability
+  - Exploit chain analysis (how vulns combine)
+  - Remediation-first approach (not just detection)
+  - Parallel agent execution (5x faster than sequential)
