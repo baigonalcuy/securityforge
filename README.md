@@ -151,13 +151,16 @@ securityforge/
 
 ## Real Run
 
-Vulnerable Python sample (16 lines: SQL injection, hardcoded key, SSRF, no error handling):
+Vulnerable Python sample (22 lines: SQL injection, hardcoded secrets, command injection, SSRF, path traversal, insecure deserialization):
 
 - **Grade:** F
-- **Risk Score:** 85/100
-- **Findings:** 27 (8 Critical, 12 High, 5 Medium, 2 Low)
-- **Duration:** ~120s
+- **Risk Score:** 70.6/100
+- **Findings:** 44 total (16 Critical, 7 High, 19 Medium, 1 Low, 1 Info)
+- **Duration:** ~240s
+- **All 5 agents:** completed
 - **Model:** MiMo v2.5 Pro
+
+![SecurityForge Results](proofs/screenshots/ui_results.png)
 
 ## License
 
